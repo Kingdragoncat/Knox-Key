@@ -17,7 +17,7 @@ cd "Knox Key Kicad"
 ### 3. Verify Project Opens
 ```bash
 # Via command line:
-kiutils open "Knox Key Kicad.kicad_pro"
+kiutils open "kicad/Knox Key Kicad.kicad_pro"
 
 # Or open KiCad GUI and use File > Open Project
 ```
@@ -37,14 +37,14 @@ kiutils open "Knox Key Kicad.kicad_pro"
 ### Making Changes
 
 #### Schematic Changes
-1. Edit `Knox Key Kicad.kicad_sch` in KiCad
+1. Edit `kicad/Knox Key Kicad.kicad_sch` in KiCad
 2. Run ERC (Electrical Rules Check):
    - `Tools > Electrical Rules Checker`
    - Fix any violations
 3. Save the file
 
 #### PCB Layout Changes
-1. Edit `Knox Key Kicad.kicad_pcb` in KiCad
+1. Edit `kicad/Knox Key Kicad.kicad_pcb` in KiCad
 2. Run DRC (Design Rules Check):
    - `Tools > Design Rules Checker`
    - Verify clearances and trace widths
