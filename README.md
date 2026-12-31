@@ -1,5 +1,9 @@
 # Knox Key
 
+<p align="center">
+  <img alt="Knox Key" src="design-images/logo.png" width="460">
+</p>
+
 got inspired after doing a talk on security keys and decided to build my own open-source USB-C FIDO2 key instead of just buying a YubiKey
 
 ## what is this thing
